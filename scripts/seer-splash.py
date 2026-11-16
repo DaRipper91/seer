@@ -16,13 +16,13 @@ ART = [
     f"{PURPLE}          .          .          ",
     f"{PURPLE}                .          *    ",
     f"{PURPLE}       *      _/{LAVENDER}\"_{PURPLE}         ",
-    f"{PURPLE}             / {GOLD}o . o{PURPLE} \        ",
+    f"{PURPLE}             / {GOLD}o . o{PURPLE} \\        ",
     f"{PURPLE}     .      (   {CYAN}^{PURPLE}   )       *  ",
     f"{LAVENDER}             )     (      .     ",
-    f"{PURPLE}    *       /       \           ",
-    f"{PURPLE}           /         \          ",
-    f"{PURPLE}          /           \         ",
-    f"{PURPLE}         /             \        "
+    f"{PURPLE}    *       /       \\           ",
+    f"{PURPLE}           /         \\          ",
+    f"{PURPLE}          /           \\         ",
+    f"{PURPLE}         /             \\        "
 ]
 
 def animate_splash():

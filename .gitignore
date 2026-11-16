@@ -6,3 +6,6 @@ seer.db
 
 # Generated man-page dumps
 seer_manuals/
+
+__pycache__/
+.pytest_cache/
