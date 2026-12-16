@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Search, Sparkles, Wand2, History, Tag as TagIcon, LayoutGrid } from "lucide-react";
+import { Search, Sparkles, Wand2, History, Tag as TagIcon } from "lucide-react";
 import "./App.css";
 
 interface Script {
