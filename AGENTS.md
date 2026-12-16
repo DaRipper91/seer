@@ -29,8 +29,11 @@ python3 scripts/seer-index.py
 # Run schema migrations
 python3 scripts/migrate_db.py
 
-# Launch FastAPI REST backend
+# Launch FastAPI REST backend (defaults to loopback 127.0.0.1:8888)
 python3 scripts/seer-api.py
+
+# Opt-in LAN bind (requires SEER_API_TOKEN; clients pass Authorization: Bearer <token> or X-Seer-Token)
+SEER_API_HOST=0.0.0.0 SEER_API_TOKEN=replace-me python3 scripts/seer-api.py
 
 # Build React / Tauri dashboard
 cd seer-dashboard && npm run build
